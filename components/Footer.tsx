@@ -36,7 +36,16 @@ const Footer: FC = () => {
 
           <div className="flex flex-col justify-between md:items-end">
             <div className="text-sm text-gray-600 md:text-right">
-              <p className="font-medium text-gray-900">AISSMS IOIT ACM Student Chapter</p>
+              <p className="font-medium text-gray-900">
+                <a
+                  href="https://ioit.acm.org"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-gray-700 hover:underline transition-colors"
+                >
+                  AISSMS IOIT ACM Student Chapter
+                </a>
+              </p>
               <p className="mt-1 flex items-center gap-1 md:justify-end text-gray-500">
                 Built with <Heart size={14} className="text-red-500" /> by students
               </p>
